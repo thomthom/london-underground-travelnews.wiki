@@ -1,3 +1,3 @@
 == Content ==
 
-* [[Release Notes]]
+* [[Release_Notes]]
