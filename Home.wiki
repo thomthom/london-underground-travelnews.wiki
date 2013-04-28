@@ -6,8 +6,8 @@ A desktop gadget for Windows Vista, Windows 7 and Windows 8.
 
 === Current Version ===
 
-Version 1.5.1 - Released 16 September 2012
+Version 1.5.2 - Released 28 April 2013
 
-[[https://bitbucket.org/thomthom/london-underground-travelnews/downloads/LondonUndergroundTravelNews.gadget|{{images/download.png|Download}}]]
+[[https://bitbucket.org/thomthom/london-underground-travelnews/src/tip/LondonUndergroundTravelNews.gadget?at=default|{{images/download.png|Download}}]]
 
 [[Release Notes]]
