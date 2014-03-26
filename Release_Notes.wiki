@@ -1,3 +1,7 @@
+=== Version 1.6.0 — 26.03.2014 ===
+* Emergency patch due to changes on the TFL site.
+* Now using the TFL API feed - should be more stable.
+
 === Version 1.5.2 — 28.04.2013 ===
 * Added support for new status "Service closed".
 
