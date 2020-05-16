@@ -2,12 +2,10 @@
 
 A desktop gadget for Windows Vista, Windows 7 and Windows 8.
 
-{{images/lutn.jpg}} 
+![](images/lutn.jpg)
 
 === Current Version ===
 
 Version 1.6.0 - Released 26 March 2014
 
-[[https://bitbucket.org/thomthom/london-underground-travelnews/src/tip/LondonUndergroundTravelNews.gadget?at=default|{{images/download.png|Download}}]]
-
-[[Release Notes]]
+[[Release_Notes]]
